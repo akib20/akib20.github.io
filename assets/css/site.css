@@ -139,6 +139,7 @@ img, video { max-width: 100%; }
   letter-spacing: -.02em;
   margin: 0 0 1.5rem;
 }
+.hero h1 .pn { font-size: .4em; font-weight: 600; font-stretch: 100%; letter-spacing: 0; white-space: nowrap; }
 .lead { font-size: clamp(1.125rem, 1rem + .45vw, 1.3125rem); line-height: 1.5; max-width: 34rem; margin-bottom: 1.25rem; }
 .status { color: var(--muted); max-width: 34rem; margin-bottom: 1.75rem; }
 .status strong { color: var(--ink); font-weight: 600; }

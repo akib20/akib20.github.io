@@ -25,7 +25,7 @@ The header and footer are repeated in every page. If you rename or add a page, u
 
 ## Getting found on Google
 
-1. Open Google Search Console, add the property `https://akib20.github.io/` (URL prefix), and choose the HTML tag method. Paste the tag into `index.html` where the comment says, commit, then press Verify.
+1. Open Google Search Console, add the property `https://akib20.github.io/` (URL prefix), and choose the HTML tag method. The verification tag is already in `index.html`, and the verification file `googlea17829e1d97443cb.html` is in the top folder. Keep both.
 2. In Search Console, open Sitemaps and submit `sitemap.xml`.
 3. Use URL Inspection on the home page and press Request indexing.
 4. Link to the site from your Google Scholar profile (Homepage field), GitHub profile (Website field), LinkedIn (Contact info and Featured), and ask for a link from your lab's team page.

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Mohammed Akib Iftakher</title>
+<meta name="description" content="Research projects by Mohammed Akib Iftakher: a hybrid memristor–MTJ Ising machine, on-chip Langevin learning with ReRAM, energy analysis of Ising hardware, on-chip learning in RRAM arrays, and hybrid-memory circuits.">
+<meta name="author" content="Mohammed Akib Iftakher">
+<link rel="canonical" href="https://akib20.github.io/research.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mohammed Akib Iftakher">
+<meta property="og:url" content="https://akib20.github.io/research.html">
+<meta property="og:title" content="Research | Mohammed Akib Iftakher">
+<meta property="og:description" content="Research projects by Mohammed Akib Iftakher: a hybrid memristor–MTJ Ising machine, on-chip Langevin learning with ReRAM, energy analysis of Ising hardware, on-chip learning in RRAM arrays, and hybrid-memory circuits.">
+<meta property="og:image" content="https://akib20.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F3F5F8">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 7 7 24h18z' fill='none' stroke='%2312243D' stroke-width='2'/%3E%3Ccircle cx='16' cy='7' r='5.5' fill='%230072B2'/%3E%3Ccircle cx='7' cy='24' r='5.5' fill='%23E69F00'/%3E%3Ccircle cx='25' cy='24' r='5.5' fill='%23CC79A7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="index.html">Akib Iftakher</a>
+    <ul>
+      <li><a href="research.html" aria-current="page">Research</a></li>
+      <li><a href="thesis.html">Thesis</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="talks.html">Talks</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
+  </nav>
+</header>
+
+<main id="main">
+<section class="page-head wrap">
+  <h1>Research</h1>
+  <p class="lead">I take probabilistic and in-memory computing from single nanodevices to working systems. Open a project for results and links.</p>
+</section>
+  <div class="wrap">
+    <div class="section-body">
+        <ul class="work">
+          <li>
+            <details>
+              <summary>
+                <h3>Hybrid memristor–MTJ Ising machine</h3>
+                <span class="meta"><em>Nature Communications</em>, 2026. Co-first author. Featured by CEA-Leti.</span>
+                <span class="desc">Stochastic magnetic tunnel junctions integrated with CMOS act as p-bits, and a HfOx memristor crossbar stores multi-level couplings. Annealing comes from the read voltage, so no ADCs are needed.</span>
+                <span class="toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li>Reached the global optimum in 3 of 3 independent runs, on both a 24-node weighted Max-Cut and a 10-node, 3-color graph-coloring problem (30 spins).</li>
+                  <li>Sigmoidal p-bit response held down to 130 ns pulses, supporting update rates above 10 MHz.</li>
+                  <li>Memristor couplings drifted by less than 15 µS over one month and still produced the optimal coloring.</li>
+                  <li>All measurements at room temperature, with no applied magnetic field.</li>
+                </ul>
+                <p class="links"><a href="https://doi.org/10.1038/s41467-026-71844-8" rel="noopener">Read the paper</a><a href="https://www.leti-cea.com/cea-tech/leti/english/Pages/What%27s-On/Press%20release/PR-Nature-Communications-Paper.aspx" rel="noopener">Read CEA-Leti’s press release</a></p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>
+                <h3>Langevin learning with fully on-chip ReRAM sampling</h3>
+                <span class="meta">IEDM 2026, publicity highlight. Co-first author.</span>
+                <span class="desc">An experimental demonstration of Metropolis-adjusted Langevin learning in which sampling runs entirely on chip, ReRAM to ReRAM.</span>
+                <span class="toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li>Selected by IEDM as one of its 2026 publicity highlights, with figures in the conference’s press kit as paper 31.4.</li>
+                  <li>Co-first author with B. W. Walker, with colleagues at C2N, CEA-Leti and partner institutions.</li>
+                </ul>
+                <p class="links"><a href="https://ieee-iedm.org/press/press-kit/#IEDM-Photos:~:text=Paper%2031.4%20Experimental%20Metropolis%2DAdjusted%20Langevin%20Learning" rel="noopener">See paper 31.4 in the IEDM press kit</a><a href="publications.html?filter=cofirst">See it in publications</a></p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>
+                <h3>Bayesian and diffusion-style learning in hardware <span class="badge">Current</span></h3>
+                <span class="meta">In progress, 2026–2027.</span>
+                <span class="desc">Extending the Langevin (MALA) work to related Bayesian and diffusion-style learning methods.</span>
+                <span class="toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li>An automated pipeline that links Cadence circuit simulations to measurements on a Lotus X test setup.</li>
+                  <li>A two-channel oscilloscope integrated into the same pipeline for readout.</li>
+                </ul>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>
+                <h3>Energy budget of a parallel sMTJ/RRAM Ising machine</h3>
+                <span class="meta">VLSI-TSA 2026. Co-author.</span>
+                <span class="desc">A 22 nm projection, built on a Cadence-validated model, of how much energy a parallel sMTJ/RRAM Ising machine needs per solve.</span>
+                <span class="toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li>Under 36 µW per spin update.</li>
+                  <li>0.6 pJ to 23 nJ per solve across MaxSAT, Max-Cut and graph coloring; under 2.1 nJ for the 24-node Max-Cut.</li>
+                  <li>Holds in both Ising and QUBO formulations.</li>
+                  <li>Showed that peripheral amplifiers, not the sMTJs or RRAM, dominate power.</li>
+                </ul>
+                <a href="https://doi.org/10.1109/VLSITSA69131.2026.11527654" rel="noopener">Read the paper</a>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>
+                <h3>On-chip learning in RRAM arrays</h3>
+                <span class="meta">With CEA-Leti. <em>Nature Communications</em> 2026; IEDM 2024 and 2026; VLSI Symposium 2025.</span>
+                <span class="desc">Training that happens inside resistive memory arrays instead of on a separate processor.</span>
+                <span class="toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li>Forward-only learning with month-scale stability (<em>Nature Communications</em>, accepted 2026).</li>
+                  <li>Forward–Forward learning using the low-voltage reset of RRAM (IEDM 2024).</li>
+                  <li>ReRAM write noise used as gradient perturbation for few-update learning (IEDM 2026).</li>
+                  <li>Customized on-chip learning for secure edge AI (VLSI Symposium 2025).</li>
+                </ul>
+                <a href="publications.html">See all publications</a>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>
+                <h3>Hybrid-memory tape-out and crossbar test board</h3>
+                <span class="meta">In progress, 2026–2027.</span>
+                <span class="desc">New silicon and a new board: circuits that combine two different emerging memory devices, and a PCB for a memristor-crossbar platform.</span>
+                <span class="toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li>Hybrid memory circuits built from two different non-volatile memory devices, designed in Cadence Virtuoso and Spectre.</li>
+                  <li>A PCB for a memristor-crossbar platform with electrical-to-optical signal conversion and hardware interfacing.</li>
+                </ul>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>
+                <h3>Automated device characterization</h3>
+                <span class="meta">Python and PyVISA.</span>
+                <span class="desc">The measurement stack behind the papers: instrument control, calibration, characterization and data acquisition.</span>
+                <span class="toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li>Drives Keysight B1530A, Keysight oscilloscopes and probe stations from Python.</li>
+                  <li>Automated voltage, current and magnetic-field sweeps for MTJ/sMTJ and memristor/RRAM devices.</li>
+                  <li>Extracts switching probabilities and their distributions, with uncertainty metrics and confidence intervals, to set pass/fail criteria for devices and datasets.</li>
+                </ul>
+              </div>
+            </details>
+          </li>
+        </ul>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div class="foot-card">
+      <p class="foot-name">Mohammed Akib Iftakher</p>
+      <p>Probabilistic and in-memory computing hardware. C2N, CNRS / Université Paris-Saclay, Palaiseau, France.</p>
+    </div>
+    <nav aria-label="Elsewhere">
+      <h2 class="foot-h">Elsewhere</h2>
+      <ul class="foot-list">
+        <li><a href="mailto:akibiftakher@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/akib-iftakher" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=w-ggaoAAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://github.com/akib20" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="On this site">
+      <h2 class="foot-h">On this site</h2>
+      <ul class="foot-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="thesis.html">Thesis</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-meta">
+    <span>© 2026 Mohammed Akib Iftakher · Hosted on GitHub Pages</span>
+    <span>Updated December 2026</span>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
